@@ -153,7 +153,7 @@ function App() {
           <div className="hero-dark-content">
             <span className="badge" style={{ backgroundColor: 'rgba(16, 185, 129, 0.1)', color: '#00c27a', borderColor: 'rgba(16, 185, 129, 0.2)', marginBottom: '24px' }}>Plataforma de Estudos</span>
 
-            <h1 className="hero-dark-title" style={{ fontSize: '56px', letterSpacing: '-0.02em', lineHeight: '1.1' }}>
+            <h1 className="hero-dark-title" style={{ letterSpacing: '-0.02em', lineHeight: '1.1' }}>
               <span className="text-white">Nunca mais perca tempo com drives bagunçados</span>
             </h1>
 
@@ -169,7 +169,7 @@ function App() {
 
           {/* Coluna Direita: Imagem do Aluno */}
           <div className="hero-image-container" style={{ position: 'relative', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-            <img src={studentImg} alt="Aluno estudando na plataforma SelvaMed" style={{ width: '100%', height: 'auto', display: 'block', transform: 'scale(1.8)' }} />
+            <img src={studentImg} alt="Aluno estudando na plataforma SelvaMed" className="hero-student-img" style={{ width: '100%', height: 'auto', display: 'block', transform: 'scale(1.8)' }} />
           </div>
         </div>
       </section>

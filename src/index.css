@@ -267,6 +267,18 @@ p {
     font-size: 40px;
     line-height: 48px;
   }
+  .container {
+    padding: 0 20px;
+  }
+  .navbar-container {
+    padding: 0 20px;
+  }
+  .section {
+    padding: 56px 0;
+  }
+  .navbar-links-dark {
+    display: none;
+  }
 }
 
 /* Cards */
@@ -637,7 +649,7 @@ footer a:hover {
 }
 
 .hero-dark-title {
-  font-size: 76px;
+  font-size: 56px;
   line-height: 1.05;
   font-weight: 800;
   margin-bottom: 24px;
@@ -825,5 +837,33 @@ footer a:hover {
   .hero-dark {
     padding-top: 100px;
     padding-bottom: 60px;
+    min-height: auto;
+    overflow: hidden;
+  }
+  .hero-dark-title {
+    font-size: 34px !important;
+    line-height: 1.15 !important;
+  }
+  .hero-dark-subtitle {
+    font-size: 16px !important;
+    margin-bottom: 32px !important;
+  }
+  .hero-image-container {
+    max-height: 300px;
+    overflow: hidden;
+    align-items: flex-end !important;
+  }
+  .hero-student-img {
+    transform: scale(1.1) !important;
+    width: auto !important;
+    max-height: 300px !important;
+    max-width: 100% !important;
+  }
+  .modal-content {
+    padding: 24px !important;
+  }
+  .btn-hero-cta {
+    width: 100%;
+    justify-content: center;
   }
 }
