@@ -196,7 +196,7 @@ function App() {
               <ul className="module-list">
                 <li className="module-item" style={{ backgroundColor: 'transparent', borderColor: 'transparent', padding: '12px 0' }}>
                   <X size={20} color="var(--neutral)" style={{ flexShrink: 0, marginTop: '2px' }} />
-                  <span className="module-title" style={{ color: 'var(--text-main)', fontWeight: 400 }}>Nenhum drive feito é completo, então, você precisa ficar comprando mais de um para os seus estudos ficar completo.</span>
+                  <span className="module-title" style={{ color: 'var(--text-main)', fontWeight: 400 }}>Nenhum drive feito é completo, então você precisa ficar comprando mais de um para que seus estudos fiquem completos.</span>
                 </li>
                 <li className="module-item" style={{ backgroundColor: 'transparent', borderColor: 'transparent', padding: '12px 0' }}>
                   <X size={20} color="var(--neutral)" style={{ flexShrink: 0, marginTop: '2px' }} />
